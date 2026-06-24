@@ -52,7 +52,7 @@
   "devDependencies": {
     "@babel/core": "^7.8.6",
     "babel-preset-expo": "~8.1.0",
-    "jest-expo": "~37.0.0",
+    "jest-expo": "~56.0.5",
     "remote-redux-devtools": "^0.5.16"
   },
   "private": true
